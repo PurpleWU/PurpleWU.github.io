@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武紫叶 — AI 应用工程师 / 前端研发</title>
+<meta name="description" content="武紫叶，AI 应用与前端工程师。十年汽车金融核心系统研发，现做 RAG、MCP Server 与 Agent 工具链。Vue 3、Python，有 PyPI 发布与线上成品。">
+<style>
+  :root { --ink:#16181d; --muted:#5f6672; --line:#e3e5ea; --link:#12489b; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; background:#fbfbfc; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px; line-height:1.72; -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:820px; margin:0 auto; padding:56px 28px 80px; }
+  .lang { text-align:right; font-size:14px; margin-bottom:28px; }
+  .lang a { color:var(--muted); text-decoration:none; margin-left:14px; }
+  .lang a.on { color:var(--ink); font-weight:600; }
+  h1 { font-size:38px; font-weight:600; letter-spacing:2px; margin:0 0 6px; }
+  .tagline { font-size:18px; color:#2b2f36; margin:0 0 4px; }
+  .meta { color:var(--muted); font-size:14.5px; margin:0 0 22px; }
+  .links { font-size:14.5px; line-height:2; margin:0 0 8px; }
+  .links b { color:#2b2f36; font-weight:600; margin-right:3px; }
+  a { color:var(--link); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  h2 {
+    font-size:13px; font-weight:700; letter-spacing:2px;
+    color:#101216; margin:38px 0 14px; padding-bottom:7px; border-bottom:1px solid var(--line);
+  }
+  p { margin:0 0 12px; }
+  ul { margin:0 0 12px; padding-left:20px; }
+  li { margin-bottom:6px; }
+  .proj { margin-bottom:26px; }
+  .proj-title { font-weight:600; font-size:16.5px; }
+  .proj-meta { color:var(--muted); font-size:14px; font-weight:400; }
+  .sub { margin-bottom:10px; }
+  .lnk { font-size:14px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; gap:16px; flex-wrap:wrap; }
+  .row .left { font-weight:600; }
+  .row .right { color:var(--muted); font-size:14.5px; white-space:nowrap; }
+  .item { margin-bottom:16px; }
+  .label { color:#3a4048; font-weight:600; }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:#8a919c; font-size:13.5px; }
+  @media (max-width:600px){ .wrap{padding:36px 20px 60px;} h1{font-size:30px;} .tagline{font-size:16px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="lang"><a href="./">EN</a><a href="./cn.html" class="on">中文</a></div>
+
+  <h1>武紫叶</h1>
+  <p class="tagline">AI 应用工程师 / 前端研发</p>
+  <p class="meta">北京 · 10 年金融科技研发 · 可远程 · 全职接单</p>
+
+  <p class="links">
+    <b>GitHub</b> <a href="https://github.com/PurpleWU">github.com/PurpleWU</a><br>
+    <b>PyPI</b> <a href="https://pypi.org/project/loan-mcp/">pypi.org/project/loan-mcp</a><br>
+    <b>在线项目</b> <a href="https://beady1231-carloan-check.ms.show/">beady1231-carloan-check.ms.show</a><br>
+    <b>MCP 服务</b> <a href="https://modelscope.cn/mcp/servers/beady1231/loan-mcp">modelscope.cn/mcp/servers/beady1231/loan-mcp</a>
+  </p>
+
+  <h2>概述</h2>
+  <p>十年金融科技研发，主做前端。在汽车金融做了十年核心业务系统，Vue 2 / Vue 3 为主，另有小程序与鸿蒙 ArkTS 应用。最近一年转向投研与 AI Agent 方向的工程实践，Python 侧能独立交付完整项目：接口、数据、前端页面、测试都自己写，发布过 PyPI 包，也有线上可访问的成品。</p>
+
+  <h2>技术能力</h2>
+  <ul>
+    <li><span class="label">前端：</span>Vue 2 / Vue 3、ECharts 数据可视化、微信小程序、HarmonyOS ArkTS 页面与组件</li>
+    <li><span class="label">AI 工程：</span>LLM 应用开发、RAG 知识库问答、MCP Server（手写协议层，不依赖 SDK）、Agent 工具链接入</li>
+    <li><span class="label">后端：</span>Python 接口服务与数据处理脚本，能独立完成从数据到页面的交付</li>
+  </ul>
+
+  <h2>项目</h2>
+
+  <div class="proj">
+    <div class="proj-title">投研分析平台 <span class="proj-meta">· Python 后端 82 个接口 / Vue 3 前端 26 个页面</span></div>
+    <p>面向二级市场的分析工具，覆盖行情、组合、归因与简报。后端接口设计与实现独立完成，前端用 Vue 3 + ECharts 搭建多页数据看板，指标卡、归因条形图、区间回撤等图表均为自绘。</p>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">MCP Server 工程 <span class="proj-meta">· 两个服务：一个零依赖实现，一个已发布上线</span></div>
+    <p class="sub"><b>invest-mcp</b> — 不使用官方 SDK，自己实现 MCP 协议层，把行情与研报能力包装成 AI 助手可调用的工具集。约 450 行，30 个测试用例；工具返回结构化结果与错误码，便于模型判断而不是编造数据。<br>
+    <span class="lnk"><a href="https://github.com/PurpleWU/invest-mcp">github.com/PurpleWU/invest-mcp</a></span></p>
+    <p class="sub"><b>loan-mcp</b> — 车贷成本测算 MCP Server，内嵌 18 条公开判例，按合同口径与真实口径双路反解年化。已发布 PyPI 0.1.2，并上架魔搭 MCP 广场可供在线调用。<br>
+    <span class="lnk"><a href="https://pypi.org/project/loan-mcp/">pypi.org/project/loan-mcp</a> ｜ <a href="https://github.com/PurpleWU/loan-mcp">github.com/PurpleWU/loan-mcp</a></span></p>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">RAG 知识库问答 <span class="proj-meta">· 文档切分 / 向量检索 / 带来源的答案生成</span></div>
+    <p>从文档入库到检索问答的完整链路，答案附带来源片段，配套语料评估脚本用于检查召回质量。</p>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">二手车定价模型与车贷核算工具 <span class="proj-meta">· BP-LightGBM-Stack，3731 条样本</span></div>
+    <p>基于真实车源数据做价格预测与偏差分析，输出价格分布、车龄折旧曲线等可视化结论，用于业务定价参考。另有面向车主的车贷成本核算页：单文件前端，判例库内嵌，无后端与 API 依赖，线上可直接使用。<br>
+    <span class="lnk"><a href="https://beady1231-carloan-check.ms.show/">beady1231-carloan-check.ms.show</a></span></p>
+  </div>
+
+  <h2>工作经历</h2>
+  <div class="item">
+    <div class="row"><span class="left">易鑫集团 · 研发工程师</span><span class="right">2016.06 – 2026.12</span></div>
+    <ul>
+      <li>汽车金融核心业务系统前端研发，Vue 2 / Vue 3 技术栈，覆盖合同、订单、风控等业务模块</li>
+      <li>微信小程序从 0 到上线的完整交付</li>
+      <li>鸿蒙应用 ArkTS 页面与组件开发</li>
+    </ul>
+  </div>
+
+  <h2>教育</h2>
+  <div class="item">
+    <div class="row"><span class="left">北京科技大学 · 工商管理硕士（MBA）</span><span class="right">2023 – 2027</span></div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="left">河北科技师范学院 · 物联网应用技术</span><span class="right">专科</span></div>
+  </div>
+
+  <footer>武紫叶 · 北京 · wuziye1231@163.com</footer>
+
+</div>
+</body>
+</html>
